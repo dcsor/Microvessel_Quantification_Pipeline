@@ -9,6 +9,8 @@ BioVoxxel Toolbox: https://imagej.net/plugins/biovoxxel-toolbox
 
 The following instructions are to run the general pipeline. Some numerical values (such as pseudo flat field correct, subtract background, or settings in CellProfiler) may have to be adjusted based on the microscope settings images were taken on.
 
+Comments are made within pipeline files to explain each steps. Within the pipeline, EC refers to endothelial cells and PC refers to pericytes.
+
 
 Instructions: 
 
