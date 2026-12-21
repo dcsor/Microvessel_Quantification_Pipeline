@@ -2,10 +2,10 @@ Image analysis pipeline to quantify microvessel structures as described in "A No
 
 Analysis is mostly performed in CellProfiler with pre-processing in Fiji/ImageJ. To conduct the pre-processing, the BioVoxxel Toolbox will need to be installed.
 
-Link to paper: https://onlinelibrary.wiley.com/doi/full/10.1111/micc.70110
-CellProfiler download: https://cellprofiler.org/
-Fiji download: https://imagej.net/software/fiji/downloads
-BioVoxxel Toolbox: https://imagej.net/plugins/biovoxxel-toolbox
+Link to paper: https://onlinelibrary.wiley.com/doi/full/10.1111/micc.70110 .
+CellProfiler download: https://cellprofiler.org/ .
+Fiji download: https://imagej.net/software/fiji/downloads .
+BioVoxxel Toolbox: https://imagej.net/plugins/biovoxxel-toolbox .
 
 The following instructions are to run the general pipeline. Some numerical values (such as pseudo flat field correct, subtract background, or settings in CellProfiler) may have to be adjusted based on the microscope settings images were taken on.
 
